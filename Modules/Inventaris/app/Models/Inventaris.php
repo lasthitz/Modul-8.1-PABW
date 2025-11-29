@@ -1,0 +1,19 @@
+<?php
+
+namespace Modules\Inventaris\App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+
+class Inventaris extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'nama_barang',
+        'kategori',
+        'jumlah',
+        'kondisi',
+        'lokasi',
+    ];
+}
